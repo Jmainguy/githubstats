@@ -1,5 +1,15 @@
 # Changelog
 
+## [1.0.2](https://github.com/Jmainguy/githubstats/compare/v1.0.1...v1.0.2) (2026-12-07)
+
+
+### Bug Fixes
+
+* **deps:** update Go module dependencies ([f49a812](https://github.com/Jmainguy/githubstats/commit/f49a812ba9660337988032565968a613641f4c4d))
+* **deps:** update module golang.org/x/oauth2 to v0.37.0 ([#58](https://github.com/Jmainguy/githubstats/issues/58)) ([90d2efc](https://github.com/Jmainguy/githubstats/commit/90d2efcdd9814c17971f8282f7cbfa068a32853e))
+* **deps:** update module golang.org/x/oauth2 to v0.38.0 ([#61](https://github.com/Jmainguy/githubstats/issues/61)) ([106fb33](https://github.com/Jmainguy/githubstats/commit/106fb33036d21316c9b91d34b5d3986fbbf9fbdf))
+* **deps:** use Go 1.27.4 toolchain ([5b96fab](https://github.com/Jmainguy/githubstats/commit/5b96fabbb419cdf3722f4a87ae3dabc76ea3e9d8))
+
 ## [1.0.1](https://github.com/Jmainguy/githubstats/compare/v1.0.0...v1.0.1) (2026-03-30)
 
 
