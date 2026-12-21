@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.4](https://github.com/Jmainguy/githubstats/compare/v1.0.3...v1.0.4) (2026-12-21)
+
+
+### Bug Fixes
+
+* **deps:** refresh dependencies and release workflows ([cb1d629](https://github.com/Jmainguy/githubstats/commit/cb1d6299c8ace321fa75f526ff6513f5161fe963))
+
 ## [1.0.3](https://github.com/Jmainguy/githubstats/compare/v1.0.2...v1.0.3) (2026-12-07)
 
 
